@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f1714" />
+  <meta name="description" content="Z1 的视频作品集" />
+  <title>Z1 · 视频作品集</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="profile" aria-label="创作者资料">
+      <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+      <div class="profile-top">
+        <img class="avatar" src="assets/avatar.jpeg" alt="Z1 的头像" />
+        <div class="identity">
+          <p class="eyebrow">VIDEO DIARY</p>
+          <h1>Z1</h1>
+          <p class="location"><span aria-hidden="true">⌖</span> IP 属地：河南</p>
+        </div>
+      </div>
+      <div class="numbers" aria-label="账号数据">
+        <div><strong>2,690</strong><span>获赞</span></div>
+        <div><strong>442</strong><span>关注</span></div>
+        <div><strong>155</strong><span>粉丝</span></div>
+      </div>
+      <div class="account">
+        <span>抖音号：94278545375</span>
+        <button id="copy-id" type="button" aria-label="复制抖音号">复制</button>
+      </div>
+    </header>
+
+    <section class="works" aria-labelledby="works-heading">
+      <div class="section-heading">
+        <p class="eyebrow">SELECTED WORKS</p>
+        <h2 id="works-heading">作品合集 <span>03</span></h2>
+      </div>
+      <div class="video-grid">
+        <article class="work-card">
+          <video controls preload="metadata" playsinline aria-label="耳边的蝉鸣 绿野悠骑"><source src="assets/cicadas.mp4" type="video/mp4" /></video>
+          <div class="work-meta"><span>01 / 03</span><h3>耳边的蝉鸣 #绿野悠骑</h3></div>
+        </article>
+        <article class="work-card">
+          <video controls preload="metadata" playsinline aria-label="我愿能以后 捉紧你的手"><source src="assets/hold-your-hand.mp4" type="video/mp4" /></video>
+          <div class="work-meta"><span>02 / 03</span><h3>我愿能以后 捉紧你的手</h3></div>
+        </article>
+        <article class="work-card">
+          <video controls preload="metadata" playsinline aria-label="平平淡淡 你你我我 城市日暮"><source src="assets/city-sunset.mp4" type="video/mp4" /></video>
+          <div class="work-meta"><span>03 / 03</span><h3>平平淡淡 你你我我 #城市日暮</h3></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite">抖音号已复制</div>
+  <script src="script.js"></script>
+</body>
+</html>
